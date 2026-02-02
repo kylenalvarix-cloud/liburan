@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+        <!-- JUDUL AWAL -->
+   <style>
+.card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 6px 15px #000000;
+    background: #fff;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.card h3 {
+    margin: 8px 0 4px;
+    font-size: 14px;
+}
+
+.card p {
+    margin: 0;
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: #ffffff;   /* INI YANG BIKIN GA ITEM */
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+nav {
+    margin-top: 6px;
+}
+
+nav a {
+    color: #7be425;          /* warna hijau */
+    text-decoration: underline; /* GARIS BAWAH */
+    margin: 0 10px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #2e7d32;          /* hijau lebih gelap saat hover */
+}
+  </style>
+  
+      <!-- JUDUL AWAL -->
+<header>
+    <h1>TRAVEL ASIK</h1>
+    <nav>
+        <a href="#menu">Beranda Travel Asik</a>
+    </nav>
+</header>
+
+<head>
+        <!-- Form Login -->
+    <style>
+        /* Reset & font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #164685, #ddb42d);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Header Logo */
+        .login-header {
+            margin-top: 40px;
+        }
+
+        .login-header img {
+            width: 850px;
+            height: auto;
+        }
+
+        /* Login Container */
+        .login-container {
+            width: 360px;
+            background: #ffffff;
+            padding: 30px;
+            margin-top: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 25px;
+        }
+
+        .input-group {
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        .input-group label {
+            font-size: 13px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .input-group input:focus {
+            border-color: #4CAF50;
+        }
+
+        /* Tombol LOGIN */
+        .btn-login {
+            width: 100%;
+            padding: 12px;
+            background: #4CAF50; /* hijau */
+            border: none;
+            color: white;
+            font-size: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-bottom: 15px; /* jarak ke tombol Kembali */
+            transition: background-color 0.3s;
+        }
+
+        .btn-login:hover {
+            background-color: #43a047; /* hijau gelap saat hover */
+        }
+
+        /* Tombol Kembali */
+        .link-red {
+            display: inline-block;
+            width: 100%;
+            padding: 12px;
+            background-color: #e53935; /* merah */
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .link-red:hover {
+            background-color: #b71c1c; /* merah gelap saat hover */
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Logo Header -->
+    <header class="login-header">
+        <img src="logo travelasik.jpg" alt="Logo travelasik">
+    </header>
+
+    <!-- Login Form -->
+    <div class="login-container">
+        <h2>Form Login</h2>
+        <p class="subtitle">Silakan login terlebih dahulu untuk melihat list liburan</p>
+
+        <form>
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" placeholder="Masukkan username">
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Masukkan password">
+            </div>
+
+            <!-- Tombol LOGIN -->
+            <button type="submit" class="btn-login">LOGIN</button>
+
+            <!-- Tombol Kembali -->
+            <a href="#" class="link-red">Kembali</a>
+        </form>
+    </div>
+
+<head>
+        <!-- Menu Makan -->
+    <style>
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.menu-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden; /* penting biar gambar ga keluar */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+.menu-info {
+    padding: 10px;
+}
+
+.menu-info h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.menu-info p {
+    color: #4CAF50;
+    font-weight: bold;
+    font-size: 13px;
+}
+</style>
+<!-- MENU LIBURAN -->
+    <br />
+<h1 id="menu" style="color: #fff;">DAFTAR LIBURAN</h1>
+<div class="menu-container">
+
+    <div class="menu-card">
+        <img src="GILI TRAWANGAN" widtch="100 px">
+        <div class="menu-info">
+            <h4>Gili Trawangan</h4>
+            <p>Rp4.500.000</p>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="BANDA NEIRA.jpg" widtch="100 px">
+        <div class="menu-info">
+            <h4>Banda Neira</h4>
+            <p>Rp5.000.000</p>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="WAEREBO.jpg" widtch="100 px">
+        <div class="menu-info">
+            <h4>Waerebo</h4>
+            <p>Rp13.000.000</p>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="RAJA AMPAT.jpg" widtch="100 px">
+        <div class="menu-info">
+            <h4>Raja Ampat</h4>
+            <p>Rp13.000.000</p>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="Lambu.jpg" widtch="100 px">
+        <div class="menu-info">
+            <h4>Lambu Bima</h4>
+            <p>Rp35.000.000</p>
+        </div>
+    </div>
+
+    <div class="menu-card">
+        <img src="indrayanti.jpg" widtch="100 px">
+        <div class="menu-info">
+            <h4>Indrayanti</h4>
+            <p>Rp17.000.000</p>
+        </div>
+    </div>
+    
+<head>
+        <!-- Footernya -->
+    <style>
+.footer {
+    background: #111;
+    color: #eee;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 28px 14px;
+}
+
+/* JUDU L */
+.footer-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* WHATSAPP */
+.wa-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    margin-bottom: 18px;
+}
+
+.wa-circle {
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wa-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.wa-number {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.wa-name {
+    color: #25D366;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ALAMAT */
+.footer-address {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #bbb;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.footer-address:hover {
+    color: #ffffff;
+}
+
+.location-circle {
+    width: 42px;
+    height: 42px;
+    background: #222;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* COPYRIGHT */
+.footer-copy {
+    font-size: 12px;
+    color: #777;
+    border-top: 1px solid #222;
+    padding-top: 12px;
+}
+    </style>
+
+<footer class="footer">
+
+    <!-- JUDUL -->
+    <p class="footer-title">Travel Asik</p>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/6281212668295" class="wa-box" target="_blank">
+
+        <div class="wa-circle">
+            <!-- ICON WHATSAPP ASLI -->
+            <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#ffffff"
+                  d="M20.52 3.48A11.82 11.82 0 0 0 12.04 0C5.42 0 .04 5.38.04 12
+                  c0 2.12.56 4.19 1.62 6.01L0 24l6.15-1.61A11.94 11.94 0 0 0 12.04 24
+                  c6.62 0 12-5.38 12-12 0-3.2-1.25-6.2-3.52-8.52z"/>
+            </svg>
+        </div>
+
+        <span class="wa-number">+6281212668295</span>
+        <span class="wa-name">( Ir.Dr.Umi Dinda Aulia )</span>
+    </a>
+
+    <!-- ALAMAT -->
+    <a href="https://maps.app.goo.gl/Sr8EhNR4MMSvE9MG6?g_st=aw"
+       class="footer-address"
+       target="_blank">
+
+        <div class="location-circle">
+            <!-- ICON GPS -->
+            <svg class="icon-location" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#e53935"
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13
+                  s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+            </svg>
+        </div>
+
+        <span>Jl.jalanin aja dulu</span>
+    </a>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-copy">
+        © 2026 Travel Asik
+    </div>
+
+</footer>
+
+
+</body>
+</head>
